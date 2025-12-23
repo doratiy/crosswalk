@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main__content">
+        <div class="light">
+            <div id ="green" class="circle"></div>
+            <div id ="red" class="circle active"></div>
+        </div>
+        <div class="zebra">
+            <div class="content">
+                <div class="road">
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                    <div class="black"></div>
+                    <div class="white"></div>
+                </div>
+            </div>
+        </div>
+        <button class="go_button">Идти</button>
+    </div>
+    <div class="container">
+        <div class="modal">
+            <div class="modal_header">
+                <span class="modal_log">Вход в аккаунт</span>
+                <img src="крест.png" class="modal_close" alt="закрыть"></img>
+            </div>
+            <form class="modal_form">
+                <input type="radio" id="up" name="choice" value="up">вверх</input>
+                <input type="radio" id="down" name="choice" value="down">вниз</input>
+                <div class="modal_button_container">
+                    <button class="modal_submit" type="submit">отправить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

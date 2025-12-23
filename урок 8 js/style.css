@@ -1,0 +1,121 @@
+form {
+    margin-left: 10px;
+    margin-right: 1700px;
+    margin-top: 20px;
+    padding: 5px;
+    border-color: "gray";  
+}
+
+.light {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+    background-color: rgb(39, 39, 39);
+    width: 150px;
+    height: 250px;
+    margin: 10px;
+}
+
+.white, .black {
+    width: 250px;
+    height: 50px;
+}
+
+.main__content {
+    display: flex;
+}
+
+img {
+    display: flex;
+    margin: 0 auto;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.zebra {
+    margin: 10px;
+}
+
+.container {
+    visibility: hidden;
+    width: 100px;
+    height: 100px;
+
+}
+
+form.active {
+    visibility: visible;
+}
+
+#green.active {
+    background-color: green;
+}
+
+#red.active {
+    background-color: red;
+}
+
+.circle {
+    margin: 10px;
+    background-color: gray;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+
+.go_button {
+    margin-top: 20px;
+    height: 20px;
+}
+
+
+
+.modal {
+    visibility: hidden;
+    position: relative;
+    width: 400px;
+    height: 500px;
+    border: 2.5px solid black;
+    display: flex;
+    background: -webkit-linear-gradient(bottom, rgb(128, 28, 85), rgb(163, 75, 135));
+}
+
+.modal_form {
+    margin-left: 20px;
+    margin-top: 150px;
+    position:fixed;
+}
+
+.modal_header {
+    display: flex;
+    position: absolute;
+    right: 0;
+}
+
+.modal_button_container {
+    margin-top: 20px;
+}
+
+.active {
+    visibility: visible;
+}
+
+.modal_close {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.red  {
+    background-color: brown;
+}
